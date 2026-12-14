@@ -52,6 +52,10 @@ class Document(Base):
     runs: Mapped[list["Run"]] = relationship(back_populates="document")
     extractions: Mapped[list["Extraction"]] = relationship(back_populates="document")
 
+    @property
+    def has_text(self) -> bool:
+        return bool(self.text)
+
 
 class Run(Base):
     __tablename__ = "runs"
