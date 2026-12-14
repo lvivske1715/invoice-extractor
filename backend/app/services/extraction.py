@@ -14,6 +14,7 @@ from app.models import (
 )
 from app.services.invoice import InvoiceData, validate_invoice
 from app.services.llm import PROMPT_VERSION, LLMClient, LLMError
+from app.services.review import supersede_open_reviews
 
 FINAL_STATUSES = {DocumentStatus.APPROVED, DocumentStatus.REJECTED}
 
@@ -97,6 +98,7 @@ def extract_document(
         run.latency_ms = int((time.monotonic() - started) * 1000)
         session.commit()
 
+    supersede_open_reviews(session, document.id)
     issues = validate_invoice(invoice)
     extraction = Extraction(
         document=document,
