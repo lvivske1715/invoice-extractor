@@ -2,9 +2,11 @@ from pathlib import Path
 
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
+ENV_FILE = Path(__file__).resolve().parents[2] / ".env"
+
 
 class Settings(BaseSettings):
-    model_config = SettingsConfigDict(env_file=".env", extra="ignore")
+    model_config = SettingsConfigDict(env_file=ENV_FILE, extra="ignore")
 
     database_url: str = "postgresql+psycopg://invoice:invoice@localhost:55432/invoice"
     llm_provider: str = "openai"
@@ -13,6 +15,10 @@ class Settings(BaseSettings):
     anthropic_api_key: str = ""
     storage_dir: Path = Path("data/documents")
     max_upload_mb: int = 20
+    llm_timeout_s: float = 60.0
+    llm_max_attempts: int = 3
+    llm_retry_delay_s: float = 1.0
+    llm_max_input_chars: int = 50_000
 
 
 settings = Settings()
