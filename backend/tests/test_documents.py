@@ -44,9 +44,7 @@ def test_upload_rejects_invalid_files(client: TestClient, data: bytes) -> None:
     assert upload(client, data).status_code == 400
 
 
-def test_upload_rejects_too_large_file(
-    client: TestClient, monkeypatch: pytest.MonkeyPatch
-) -> None:
+def test_upload_rejects_too_large_file(client: TestClient, monkeypatch: pytest.MonkeyPatch) -> None:
     monkeypatch.setattr(settings, "max_upload_mb", 0)
     assert upload(client, make_pdf("big")).status_code == 413
 
