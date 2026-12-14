@@ -3,6 +3,7 @@ from pathlib import Path
 
 import pytest
 from fastapi.testclient import TestClient
+from httpx import Response
 from sqlalchemy.orm import Session
 
 from app.config import settings
@@ -36,6 +37,10 @@ def client(session: Session, storage_dir: Path) -> Iterator[TestClient]:
         yield TestClient(app)
     finally:
         app.dependency_overrides.clear()
+
+
+def upload(client: TestClient, data: bytes, filename: str = "invoice.pdf") -> Response:
+    return client.post("/documents", files={"file": (filename, data, "application/pdf")})
 
 
 def make_pdf(text: str) -> bytes:

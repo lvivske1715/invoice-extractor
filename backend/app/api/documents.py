@@ -1,20 +1,18 @@
 import hashlib
 from typing import Annotated
 
-from fastapi import APIRouter, Depends, HTTPException, Query, Response, UploadFile, status
+from fastapi import APIRouter, HTTPException, Query, Response, UploadFile, status
 from sqlalchemy import select
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
+from app.api.deps import SessionDep, get_document_or_404
 from app.config import settings
-from app.db import get_session
 from app.models import Document, DocumentSource
 from app.schemas import DocumentDetail, DocumentOut
 from app.services.pdf import InvalidPdfError, extract_text
 
 router = APIRouter(prefix="/documents", tags=["documents"])
-
-SessionDep = Annotated[Session, Depends(get_session)]
 
 
 async def read_limited(file: UploadFile, max_bytes: int) -> bytes:
@@ -82,7 +80,4 @@ def list_documents(
 
 @router.get("/{document_id}", response_model=DocumentDetail)
 def get_document(document_id: int, session: SessionDep) -> Document:
-    document = session.get(Document, document_id)
-    if document is None:
-        raise HTTPException(status.HTTP_404_NOT_FOUND, "document not found")
-    return document
+    return get_document_or_404(session, document_id)

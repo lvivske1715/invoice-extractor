@@ -5,11 +5,7 @@ import pytest
 from fastapi.testclient import TestClient
 
 from app.config import settings
-from tests.conftest import make_pdf
-
-
-def upload(client: TestClient, data: bytes, filename: str = "invoice.pdf"):
-    return client.post("/documents", files={"file": (filename, data, "application/pdf")})
+from tests.conftest import make_pdf, upload
 
 
 def test_upload_creates_document(client: TestClient, storage_dir: Path) -> None:
