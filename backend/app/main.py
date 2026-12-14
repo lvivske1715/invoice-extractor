@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 
-from app.api import documents, extractions, health
+from app.api import documents, extractions, health, review
 
 
 def create_app() -> FastAPI:
@@ -8,6 +8,7 @@ def create_app() -> FastAPI:
     app.include_router(health.router)
     app.include_router(documents.router)
     app.include_router(extractions.router)
+    app.include_router(review.router)
     return app
 
 
