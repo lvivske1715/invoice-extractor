@@ -72,7 +72,6 @@ def parse_email(raw: bytes) -> ParsedEmail:
 
 
 def ingest_email(session: Session, raw: bytes) -> EmailIngestResult:
-    """Store every PDF attached to a raw RFC 822 email as a document."""
     parsed = parse_email(raw)
     result = EmailIngestResult(parsed.message_id, parsed.sender, parsed.subject)
     max_bytes = settings.max_upload_mb * 1024 * 1024

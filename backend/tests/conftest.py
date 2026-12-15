@@ -44,7 +44,6 @@ def upload(client: TestClient, data: bytes, filename: str = "invoice.pdf") -> Re
 
 
 def make_pdf(text: str) -> bytes:
-    """Build a minimal one-page PDF with the given line of text."""
     stream = f"BT /F1 12 Tf 72 720 Td ({text}) Tj ET".encode()
     objects = [
         b"<< /Type /Catalog /Pages 2 0 R >>",
