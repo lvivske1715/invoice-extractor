@@ -28,6 +28,19 @@ services:
       db:
         condition: service_healthy
 
+  worker:
+    build: ./backend
+    command: python -m app.worker
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://invoice:invoice@db:5432/invoice
+    volumes:
+      - ./data:/app/data
+    depends_on:
+      api:
+        condition: service_started
+    restart: unless-stopped
+
   web:
     build: ./frontend
     ports:

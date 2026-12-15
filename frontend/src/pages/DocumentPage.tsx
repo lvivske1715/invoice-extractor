@@ -5,7 +5,7 @@ import InvoiceView, { Issues } from "../components/InvoiceView";
 import Loading from "../components/Loading";
 import StatusBadge from "../components/StatusBadge";
 import { formatDate } from "../format";
-import { useResource } from "../useResource";
+import { useAutoRefresh, useResource } from "../useResource";
 
 const FINAL_STATUSES = new Set(["approved", "rejected"]);
 
@@ -23,6 +23,7 @@ export default function DocumentPage({ id }: { id: number }) {
   const resource = useResource(() => loadDocument(id), `document-${id}`);
   const [extracting, setExtracting] = useState(false);
   const [error, setError] = useState<string>();
+  useAutoRefresh(resource.data?.document.status === "received", resource.reload);
 
   if (!resource.data) return <Loading error={resource.error} />;
   const { document, extraction, runs, review } = resource.data;

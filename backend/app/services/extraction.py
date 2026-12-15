@@ -4,17 +4,11 @@ from collections.abc import Callable
 from sqlalchemy.orm import Session
 
 from app.config import settings
-from app.models import (
-    Document,
-    DocumentStatus,
-    Extraction,
-    ReviewItem,
-    Run,
-    RunStatus,
-)
+from app.models import Document, DocumentStatus, Extraction, Run, RunStatus
+from app.services.duplicates import find_duplicates
 from app.services.invoice import InvoiceData, validate_invoice
 from app.services.llm import PROMPT_VERSION, LLMClient, LLMError
-from app.services.review import supersede_open_reviews
+from app.services.review import open_review, supersede_open_reviews
 
 FINAL_STATUSES = {DocumentStatus.APPROVED, DocumentStatus.REJECTED}
 
@@ -99,7 +93,7 @@ def extract_document(
         session.commit()
 
     supersede_open_reviews(session, document.id)
-    issues = validate_invoice(invoice)
+    issues = validate_invoice(invoice) + find_duplicates(session, document.id, invoice)
     extraction = Extraction(
         document=document,
         run_id=run.id,
@@ -109,15 +103,7 @@ def extract_document(
     session.add(extraction)
 
     if issues:
-        document.status = DocumentStatus.NEEDS_REVIEW
-        session.flush()
-        session.add(
-            ReviewItem(
-                document_id=document.id,
-                extraction_id=extraction.id,
-                reason="; ".join(issues),
-            )
-        )
+        open_review(session, document, "; ".join(issues), extraction)
     else:
         document.status = DocumentStatus.EXTRACTED
 

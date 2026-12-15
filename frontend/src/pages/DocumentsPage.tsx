@@ -4,7 +4,7 @@ import { api } from "../api";
 import Loading from "../components/Loading";
 import StatusBadge from "../components/StatusBadge";
 import { formatDate } from "../format";
-import { useResource } from "../useResource";
+import { useAutoRefresh, useResource } from "../useResource";
 
 async function uploadFile(file: File): Promise<string> {
   if (file.name.toLowerCase().endsWith(".eml")) {
@@ -21,6 +21,8 @@ async function uploadFile(file: File): Promise<string> {
 
 export default function DocumentsPage() {
   const documents = useResource(api.listDocuments, "documents");
+  const waiting = documents.data?.some((document) => document.status === "received") ?? false;
+  useAutoRefresh(waiting, documents.reload);
   const [messages, setMessages] = useState<string[]>([]);
   const [uploading, setUploading] = useState(false);
 
