@@ -19,6 +19,21 @@ alembic upgrade head
 uvicorn app.main:app --reload --port 18000
 ```
 
+## Email ingestion
+
+PDF attachments of incoming emails become documents with `source = email` and the sender's address.
+
+- `POST /emails` takes a raw email file (`.eml`) and stores its PDF attachments.
+- The mail poller reads unseen messages from an IMAP mailbox, stores their PDF attachments and marks the messages as seen. Set `IMAP_HOST`, `IMAP_USER`, `IMAP_PASSWORD` (and optionally `IMAP_FOLDER`) in `.env`, then run:
+
+```bash
+docker compose --profile mail up -d
+# or once, from backend/
+python -m app.mail_poller --once
+```
+
+Use a dedicated mailbox: every unseen message in the folder is processed. For Gmail, enable IMAP and use an app password.
+
 ## Tests
 
 ```bash

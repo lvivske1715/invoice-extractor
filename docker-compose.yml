@@ -28,5 +28,19 @@ services:
       db:
         condition: service_healthy
 
+  mail-poller:
+    build: ./backend
+    command: python -m app.mail_poller
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://invoice:invoice@db:5432/invoice
+    volumes:
+      - ./data:/app/data
+    depends_on:
+      api:
+        condition: service_started
+    restart: unless-stopped
+    profiles: [mail]
+
 volumes:
   pgdata:
