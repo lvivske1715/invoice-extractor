@@ -23,7 +23,7 @@ def main() -> None:
 
     while True:
         try:
-            ingested = poll_once()
+            processed = poll_once()
         except MailboxConfigError as exc:
             raise SystemExit(f"mail poller is not configured: {exc}") from exc
         except (OSError, imaplib.IMAP4.error, MailboxError) as exc:
@@ -31,7 +31,7 @@ def main() -> None:
             if args.once:
                 raise SystemExit(1) from exc
         else:
-            log.info("poll finished, %d message(s) ingested", ingested)
+            log.info("poll finished, %d message(s) processed", processed)
         if args.once:
             return
         time.sleep(settings.imap_poll_interval_s)

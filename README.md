@@ -19,6 +19,22 @@ alembic upgrade head
 uvicorn app.main:app --reload --port 18000
 ```
 
+## Web interface
+
+With Docker, `docker compose up -d` serves the interface at http://localhost:18080.
+
+For development, run the API as above and then:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Vite serves the interface at http://localhost:5173 and proxies `/api` to the API at `API_URL` (default `http://localhost:18000`).
+
+The interface lists documents, uploads PDFs and `.eml` files, runs extraction and shows the result, and lets a reviewer approve (as is or with corrections) or reject items in the review queue.
+
 ## Email ingestion
 
 PDF attachments of incoming emails become documents with `source = email` and the sender's address.
@@ -40,4 +56,8 @@ Use a dedicated mailbox: every unseen message in the folder is processed. For Gm
 cd backend
 ruff check .
 pytest
+
+cd frontend
+npm run lint
+npm test
 ```

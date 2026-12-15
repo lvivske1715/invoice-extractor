@@ -28,6 +28,13 @@ services:
       db:
         condition: service_healthy
 
+  web:
+    build: ./frontend
+    ports:
+      - "${WEB_PORT:-18080}:80"
+    depends_on:
+      - api
+
   mail-poller:
     build: ./backend
     command: python -m app.mail_poller

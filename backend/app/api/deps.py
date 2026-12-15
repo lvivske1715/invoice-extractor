@@ -17,7 +17,8 @@ def get_document_or_404(session: Session, document_id: int) -> Document:
 
 
 async def read_limited(file: UploadFile, max_mb: int) -> bytes:
-    data = await file.read(max_mb * 1024 * 1024 + 1)
-    if len(data) > max_mb * 1024 * 1024:
+    max_bytes = max_mb * 1024 * 1024
+    data = await file.read(max_bytes + 1)
+    if len(data) > max_bytes:
         raise HTTPException(status.HTTP_413_CONTENT_TOO_LARGE, f"file is larger than {max_mb} MB")
     return data

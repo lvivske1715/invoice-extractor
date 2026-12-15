@@ -21,7 +21,6 @@ def store_pdf(
     source: DocumentSource,
     sender: str | None = None,
 ) -> tuple[Document, bool]:
-    """Save a PDF as a document; returns the document and whether it was created."""
     sha256 = hashlib.sha256(data).hexdigest()
     existing = find_by_sha256(session, sha256)
     if existing is not None:

@@ -202,7 +202,6 @@ def get_llm_client() -> LLMClient:
         client = anthropic.Anthropic(
             api_key=settings.anthropic_api_key,
             timeout=settings.llm_timeout_s,
-            # Retries are done by the extraction service so every attempt is counted in the run.
             max_retries=0,
         )
         return AnthropicClient(client, settings.llm_model)

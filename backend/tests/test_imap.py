@@ -81,10 +81,23 @@ def test_too_large_message_is_marked_seen_without_ingesting(
     monkeypatch.setattr(settings, "max_email_mb", 0)
     imap = FakeIMAP({b"7": make_email(("m4.pdf", make_pdf("M-4"), PDF), sender="c@imap.test")})
 
-    assert poll_mailbox(session, imap) == 0
+    assert poll_mailbox(session, imap) == 1
 
     assert imap.seen == {b"7"}
     assert documents_from(session, "c@imap.test") == []
+
+
+def test_message_deleted_before_fetch_is_ignored(session: Session) -> None:
+    class EmptyFetchIMAP(FakeIMAP):
+        def uid(self, command: str, *args: object) -> tuple[str, list]:
+            if command == "FETCH":
+                return "OK", [None]
+            return super().uid(command, *args)
+
+    imap = EmptyFetchIMAP({b"9": b""})
+
+    assert poll_mailbox(session, imap) == 0
+    assert imap.seen == set()
 
 
 def test_failed_search_raises(session: Session) -> None:

@@ -38,33 +38,35 @@ def open_mailbox() -> Iterator[imaplib.IMAP4]:
         yield imap
 
 
+def _fetch(imap: imaplib.IMAP4, uid: bytes) -> bytes | None:
+    data = _ok(imap.uid("FETCH", uid, "(BODY.PEEK[])"))
+    return data[0][1] if data and isinstance(data[0], tuple) else None
+
+
+def _ingest(session: Session, uid: bytes, raw: bytes) -> bool:
+    if len(raw) > settings.max_email_mb * 1024 * 1024:
+        log.warning("message %s is larger than %s MB, skipped", uid, settings.max_email_mb)
+        return True
+    try:
+        result = ingest_email(session, raw)
+    except Exception:
+        session.rollback()
+        log.exception("message %s could not be ingested, will retry", uid)
+        return False
+    log.info("message %s from %s: %d document(s)", uid, result.sender, len(result.documents))
+    for skipped in result.skipped:
+        log.warning("message %s: %s skipped: %s", uid, skipped.filename, skipped.reason)
+    return True
+
+
 def poll_mailbox(session: Session, imap: imaplib.IMAP4) -> int:
-    """Ingest unseen messages and mark them as seen; returns how many were ingested."""
     [uids] = _ok(imap.uid("SEARCH", None, "UNSEEN"))
-    max_bytes = settings.max_email_mb * 1024 * 1024
-    ingested = 0
-
+    handled = 0
     for uid in uids.split():
-        raw = _ok(imap.uid("FETCH", uid, "(BODY.PEEK[])"))[0][1]
-        if len(raw) > max_bytes:
-            log.warning("message %s is larger than %s MB, skipped", uid, settings.max_email_mb)
-        else:
-            try:
-                result = ingest_email(session, raw)
-            except Exception:
-                session.rollback()
-                log.exception("message %s could not be ingested, will retry", uid)
-                continue
-            log.info(
-                "message %s from %s: %d document(s), %d attachment(s) skipped",
-                uid,
-                result.sender,
-                len(result.documents),
-                len(result.skipped),
-            )
-            for skipped in result.skipped:
-                log.warning("message %s: %s skipped: %s", uid, skipped.filename, skipped.reason)
-            ingested += 1
-        _ok(imap.uid("STORE", uid, "+FLAGS", "(\\Seen)"))
-
-    return ingested
+        raw = _fetch(imap, uid)
+        if raw is None:
+            log.warning("message %s disappeared before it was fetched", uid)
+        elif _ingest(session, uid, raw):
+            _ok(imap.uid("STORE", uid, "+FLAGS", "(\\Seen)"))
+            handled += 1
+    return handled
