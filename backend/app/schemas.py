@@ -75,3 +75,20 @@ class ApproveRequest(BaseModel):
 
 class RejectRequest(BaseModel):
     note: str | None = None
+
+
+class SkippedAttachmentOut(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+
+    filename: str
+    reason: str
+
+
+class EmailIngestOut(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+
+    message_id: str | None
+    sender: str | None
+    subject: str | None
+    documents: list[DocumentOut]
+    skipped: list[SkippedAttachmentOut]

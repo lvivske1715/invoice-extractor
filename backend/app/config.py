@@ -19,6 +19,15 @@ class Settings(BaseSettings):
     llm_max_attempts: int = 3
     llm_retry_delay_s: float = 1.0
     llm_max_input_chars: int = 50_000
+    max_email_mb: int = 40
+    imap_host: str = ""
+    imap_port: int = 993
+    imap_ssl: bool = True
+    imap_user: str = ""
+    imap_password: str = ""
+    imap_folder: str = "INBOX"
+    imap_poll_interval_s: float = 60.0
+    imap_timeout_s: float = 30.0
 
 
 settings = Settings()
