@@ -3,7 +3,7 @@ from datetime import UTC, datetime
 from sqlalchemy import func, update
 from sqlalchemy.orm import Session
 
-from app.models import DocumentStatus, Extraction, ReviewItem, ReviewStatus
+from app.models import Document, DocumentStatus, Extraction, ReviewItem, ReviewStatus
 from app.services.invoice import InvoiceData, validate_invoice
 
 
@@ -23,6 +23,13 @@ def supersede_open_reviews(session: Session, document_id: int) -> None:
         .where(ReviewItem.document_id == document_id, ReviewItem.status == ReviewStatus.OPEN)
         .values(status=ReviewStatus.SUPERSEDED, resolved_at=func.now())
     )
+
+
+def open_review(
+    session: Session, document: Document, reason: str, extraction: Extraction | None = None
+) -> None:
+    document.status = DocumentStatus.NEEDS_REVIEW
+    session.add(ReviewItem(document=document, extraction=extraction, reason=reason))
 
 
 def _resolve(item: ReviewItem, status: ReviewStatus, note: str | None) -> None:

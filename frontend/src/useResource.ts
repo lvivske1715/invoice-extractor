@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 
+const REFRESH_MS = 3000;
+
 export function useResource<T>(load: () => Promise<T>, key: string) {
   const loadRef = useRef(load);
   const [reloads, setReloads] = useState(0);
@@ -21,4 +23,12 @@ export function useResource<T>(load: () => Promise<T>, key: string) {
   }, [key, reloads]);
 
   return { ...result, reload: () => setReloads((count) => count + 1) };
+}
+
+export function useAutoRefresh(active: boolean, reload: () => void) {
+  useEffect(() => {
+    if (!active) return;
+    const timer = setTimeout(reload, REFRESH_MS);
+    return () => clearTimeout(timer);
+  });
 }

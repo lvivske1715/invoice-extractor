@@ -20,6 +20,7 @@ class Settings(BaseSettings):
     llm_retry_delay_s: float = 1.0
     llm_max_input_chars: int = 50_000
     max_email_mb: int = 40
+    worker_poll_interval_s: float = 5.0
     imap_host: str = ""
     imap_port: int = 993
     imap_ssl: bool = True

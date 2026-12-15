@@ -19,6 +19,18 @@ alembic upgrade head
 uvicorn app.main:app --reload --port 18000
 ```
 
+## Automatic processing
+
+The worker extracts data from every new document (uploaded or received by email) and sends unclear cases to the review queue:
+
+- invoices that fail validation;
+- possible duplicates: the same invoice number from the same vendor (matched by tax ID, or by name when there is no tax ID);
+- documents without text, such as scanned PDFs.
+
+`docker compose up -d` starts the worker. To run it locally, from `backend/`, use `python -m app.worker`: it checks for new documents every `WORKER_POLL_INTERVAL_S` seconds. With `--once` it processes pending documents and exits.
+
+Failed extractions are not retried automatically; use Extract in the interface.
+
 ## Web interface
 
 With Docker, `docker compose up -d` serves the interface at http://localhost:18080.
