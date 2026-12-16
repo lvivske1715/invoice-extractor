@@ -1,0 +1,27 @@
+{
+  "invoice_number": "2026/A-0193",
+  "invoice_date": "2026-10-21",
+  "due_date": "2026-11-20",
+  "currency": "EUR",
+  "vendor_name": "Soluciones Mediterráneo S.L.",
+  "vendor_tax_id": "B12345678",
+  "customer_name": "Clínica Veterinaria Albufera S.L.",
+  "customer_tax_id": "B87654321",
+  "line_items": [
+    {
+      "description": "Mantenimiento informático mensual",
+      "quantity": "1",
+      "unit_price": "320.00",
+      "amount": "320.00"
+    },
+    {
+      "description": "Licencia antivirus (puesto)",
+      "quantity": "8",
+      "unit_price": "12.50",
+      "amount": "100.00"
+    }
+  ],
+  "subtotal": "420.00",
+  "tax_amount": "88.20",
+  "total": "508.20"
+}

@@ -1,0 +1,27 @@
+{
+  "invoice_number": "FV/112/11/2026",
+  "invoice_date": "2026-11-20",
+  "due_date": "2026-12-04",
+  "currency": "PLN",
+  "vendor_name": "Kwiatowa Sp. z o.o.",
+  "vendor_tax_id": "525-123-45-67",
+  "customer_name": "Hotel Pod Lipami S.A.",
+  "customer_tax_id": "676-987-65-43",
+  "line_items": [
+    {
+      "description": "Dekoracje kwiatowe – recepcja",
+      "quantity": "4",
+      "unit_price": "350.00",
+      "amount": "1400.00"
+    },
+    {
+      "description": "Bukiety okolicznościowe",
+      "quantity": "10",
+      "unit_price": "85.00",
+      "amount": "850.00"
+    }
+  ],
+  "subtotal": "2250.00",
+  "tax_amount": "517.50",
+  "total": "2767.50"
+}

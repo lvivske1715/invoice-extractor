@@ -31,6 +31,14 @@ The worker extracts data from every new document (uploaded or received by email)
 
 Failed extractions are not retried automatically; use Extract in the interface.
 
+## Eval
+
+`backend/evals/cases` holds 25 labeled invoices: two PDFs and 23 invoice texts in different languages, layouts, currencies and number formats. Each `name.pdf` or `name.txt` has the expected result in `name.json`.
+
+From `backend/`, `python -m evals` extracts every case with the configured model and prints a report: field accuracy, invoices extracted without mistakes, how many would go to review, tokens, and every mismatch. Options: `--min-accuracy 0.9` fails below 90%, `--report FILE` appends the report to a file.
+
+The Eval workflow in GitHub Actions runs on every change to the prompt, the invoice schema or the cases, and shows the report in the run summary. It needs the `ANTHROPIC_API_KEY` repository secret (or `OPENAI_API_KEY` with the `LLM_PROVIDER=openai` variable); the `LLM_MODEL` and `EVAL_MIN_ACCURACY` variables override the defaults (`claude-haiku-5-5`, 0.9).
+
 ## Web interface
 
 With Docker, `docker compose up -d` serves the interface at http://localhost:18080.

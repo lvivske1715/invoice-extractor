@@ -1,0 +1,51 @@
+{
+  "invoice_number": "HOS-30917",
+  "invoice_date": "2026-12-18",
+  "due_date": "2027-01-17",
+  "currency": "USD",
+  "vendor_name": "Harborview Office Supply",
+  "vendor_tax_id": null,
+  "customer_name": "Westbrook Law Partners",
+  "customer_tax_id": null,
+  "line_items": [
+    {
+      "description": "Copy paper A4, box",
+      "quantity": "5",
+      "unit_price": "32.00",
+      "amount": "160.00"
+    },
+    {
+      "description": "Ballpoint pens, blue (50)",
+      "quantity": "2",
+      "unit_price": "14.50",
+      "amount": "29.00"
+    },
+    {
+      "description": "Hanging file folders (25)",
+      "quantity": "4",
+      "unit_price": "18.75",
+      "amount": "75.00"
+    },
+    {
+      "description": "Toner cartridge HP 58A",
+      "quantity": "3",
+      "unit_price": "89.90",
+      "amount": "269.70"
+    },
+    {
+      "description": "Desk organizer, mesh",
+      "quantity": "6",
+      "unit_price": "12.40",
+      "amount": "74.40"
+    },
+    {
+      "description": "Sticky notes 3x3 (12 pk)",
+      "quantity": "10",
+      "unit_price": "7.25",
+      "amount": "72.50"
+    }
+  ],
+  "subtotal": "680.60",
+  "tax_amount": "49.34",
+  "total": "729.94"
+}

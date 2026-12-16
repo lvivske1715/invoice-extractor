@@ -1,0 +1,27 @@
+{
+  "invoice_number": "2026-017",
+  "invoice_date": "2026-11-28",
+  "due_date": null,
+  "currency": "USD",
+  "vendor_name": "Maya Lindqvist",
+  "vendor_tax_id": null,
+  "customer_name": "Paper Moon Publishing",
+  "customer_tax_id": null,
+  "line_items": [
+    {
+      "description": "Cover illustration \"The Quiet Harbor\"",
+      "quantity": null,
+      "unit_price": null,
+      "amount": "1200.00"
+    },
+    {
+      "description": "Interior spot illustrations (6)",
+      "quantity": null,
+      "unit_price": null,
+      "amount": "600.00"
+    }
+  ],
+  "subtotal": null,
+  "tax_amount": null,
+  "total": "1800.00"
+}

@@ -1,0 +1,23 @@
+BRIGHTLINE CONSULTING INC.
+450 Harbor Blvd, Suite 210, Oakland, CA 94607
+EIN 84-1234567
+
+INVOICE
+Invoice #: BL-10458
+Invoice Date: Nov 4, 2026
+Due Date: Dec 4, 2026
+
+Bill To:
+Greenfield Analytics LLC
+88 Market Street, San Francisco, CA 94105
+
+Description                         Hours   Rate      Amount
+Data pipeline audit                  12     $150.00   $1,800.00
+Dashboard redesign                   20     $125.00   $2,500.00
+Stakeholder workshop (half day)       1     $900.00     $900.00
+
+Subtotal                                              $5,200.00
+Sales Tax (0%)                                            $0.00
+TOTAL DUE                                             $5,200.00
+
+Thank you for your business!

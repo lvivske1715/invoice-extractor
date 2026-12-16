@@ -1,0 +1,14 @@
+Summit Outdoor Gear Co.
+Tax ID: 91-7654321
+INVOICE SO-5520   Date: 2026-11-11   Terms: Net 15, due 2026-11-26
+
+Ship to / Bill to: Alpine Youth Club
+
+Item                         Qty   Price     Line total
+Trekking poles (pair)          10   $60.00    $600.00
+Headlamp 300lm                 10   $35.00    $350.00
+Club discount                              -$95.00
+
+Subtotal                                    $855.00
+Tax 8%                                       $68.40
+Total                                       $923.40

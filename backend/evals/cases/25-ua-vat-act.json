@@ -1,0 +1,27 @@
+{
+  "invoice_number": "2312",
+  "invoice_date": "2026-12-01",
+  "due_date": "2026-12-15",
+  "currency": "UAH",
+  "vendor_name": "ПрАТ «Західенергосервіс»",
+  "vendor_tax_id": "123456789012",
+  "customer_name": "ТОВ «Еко Ферма Поділля»",
+  "customer_tax_id": "987654321098",
+  "line_items": [
+    {
+      "description": "Технічне обслуговування трансформаторної підстанції",
+      "quantity": "1",
+      "unit_price": "14400.00",
+      "amount": "14400.00"
+    },
+    {
+      "description": "Заміна запобіжників",
+      "quantity": "6",
+      "unit_price": "600.00",
+      "amount": "3600.00"
+    }
+  ],
+  "subtotal": null,
+  "tax_amount": "3000.00",
+  "total": "18000.00"
+}

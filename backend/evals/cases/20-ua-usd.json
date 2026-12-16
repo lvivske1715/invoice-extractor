@@ -1,0 +1,27 @@
+{
+  "invoice_number": "2026-UA-019",
+  "invoice_date": "2026-12-08",
+  "due_date": "2026-12-18",
+  "currency": "USD",
+  "vendor_name": "ФОП Мельник Андрій Олегович",
+  "vendor_tax_id": "3198765432",
+  "customer_name": "Brightwave Media Ltd",
+  "customer_tax_id": null,
+  "line_items": [
+    {
+      "description": "Розробка мобільного застосунку (листопад 2026)",
+      "quantity": "1",
+      "unit_price": "3200.00",
+      "amount": "3200.00"
+    },
+    {
+      "description": "Дизайн іконок",
+      "quantity": "12",
+      "unit_price": "25.00",
+      "amount": "300.00"
+    }
+  ],
+  "subtotal": null,
+  "tax_amount": null,
+  "total": "3500.00"
+}

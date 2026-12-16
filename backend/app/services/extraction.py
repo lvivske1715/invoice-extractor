@@ -42,8 +42,8 @@ def _add_usage(run: Run, input_tokens: int | None, output_tokens: int | None) ->
     run.output_tokens = ((run.output_tokens or 0) + (output_tokens or 0)) or None
 
 
-def _call_with_retries(
-    client: LLMClient, text: str, run: Run, sleep: Callable[[float], None]
+def call_with_retries(
+    client: LLMClient, text: str, run: Run, sleep: Callable[[float], None] = time.sleep
 ) -> InvoiceData:
     while True:
         run.attempts += 1
@@ -80,7 +80,7 @@ def extract_document(
 
     started = time.monotonic()
     try:
-        invoice = _call_with_retries(client, document.text, run, sleep)
+        invoice = call_with_retries(client, document.text, run, sleep)
     except LLMError as exc:
         run.status = RunStatus.FAILED
         run.error = str(exc)[:2000]

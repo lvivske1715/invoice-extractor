@@ -1,0 +1,17 @@
+Harborview Office Supply
+Invoice No: HOS-30917
+Invoice date: 12/18/2026
+Due: 01/17/2027
+Customer: Westbrook Law Partners
+
+SKU     Description                 Qty   Unit     Ext.
+P-100   Copy paper A4, box            5   32.00   160.00
+P-210   Ballpoint pens, blue (50)     2   14.50    29.00
+F-330   Hanging file folders (25)     4   18.75    75.00
+T-040   Toner cartridge HP 58A        3   89.90   269.70
+D-512   Desk organizer, mesh          6   12.40    74.40
+S-077   Sticky notes 3x3 (12 pk)     10    7.25    72.50
+
+Subtotal                                      680.60
+Sales tax 7.25%                                49.34
+Total (USD)                                   729.94

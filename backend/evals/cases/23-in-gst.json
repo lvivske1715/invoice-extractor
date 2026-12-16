@@ -1,0 +1,27 @@
+{
+  "invoice_number": "SSPL/26-27/0412",
+  "invoice_date": "2026-11-25",
+  "due_date": "2026-12-10",
+  "currency": "INR",
+  "vendor_name": "Shakti Software Pvt. Ltd.",
+  "vendor_tax_id": "29ABCDE1234F1Z5",
+  "customer_name": "Kaveri Textiles Ltd.",
+  "customer_tax_id": "33PQRSX5678K1Z2",
+  "line_items": [
+    {
+      "description": "ERP implementation",
+      "quantity": "1",
+      "unit_price": "100000.00",
+      "amount": "100000.00"
+    },
+    {
+      "description": "User training (days)",
+      "quantity": "5",
+      "unit_price": "5000.00",
+      "amount": "25000.00"
+    }
+  ],
+  "subtotal": "125000.00",
+  "tax_amount": "22500.00",
+  "total": "147500.00"
+}
