@@ -1,0 +1,27 @@
+{
+  "invoice_number": "2026-1108",
+  "invoice_date": "2026-11-08",
+  "due_date": "2026-11-30",
+  "currency": "JPY",
+  "vendor_name": "株式会社青空システム",
+  "vendor_tax_id": "T1234567890123",
+  "customer_name": "株式会社さくらデザイン",
+  "customer_tax_id": null,
+  "line_items": [
+    {
+      "description": "ウェブサイト保守",
+      "quantity": "1",
+      "unit_price": "50000",
+      "amount": "50000"
+    },
+    {
+      "description": "サーバー費用(11月)",
+      "quantity": "1",
+      "unit_price": "12000",
+      "amount": "12000"
+    }
+  ],
+  "subtotal": "62000",
+  "tax_amount": "6200",
+  "total": "68200"
+}

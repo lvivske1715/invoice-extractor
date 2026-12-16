@@ -1,0 +1,27 @@
+{
+  "invoice_number": "2026110045",
+  "invoice_date": "2026-11-15",
+  "due_date": "2026-11-29",
+  "currency": "CZK",
+  "vendor_name": "Pivovarské služby s.r.o.",
+  "vendor_tax_id": "CZ27654321",
+  "customer_name": "Restaurace U Mostu s.r.o.",
+  "customer_tax_id": "CZ08765432",
+  "line_items": [
+    {
+      "description": "Sanitace výčepního zařízení",
+      "quantity": "2",
+      "unit_price": "1800.00",
+      "amount": "3600.00"
+    },
+    {
+      "description": "Náhradní kohout",
+      "quantity": "1",
+      "unit_price": "950.00",
+      "amount": "950.00"
+    }
+  ],
+  "subtotal": "4550.00",
+  "tax_amount": "955.50",
+  "total": "5505.50"
+}

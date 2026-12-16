@@ -1,0 +1,20 @@
+Baltic Freight Forwarding SIA          Page 1 of 2
+VAT LV40003123456
+INVOICE BFF-26-1203   Date 2026-12-03   Due 2026-12-17
+Customer: Nordic Furniture AB, VAT SE556677889901
+
+Description                          Qty   Unit price   Amount
+Container 40' Riga–Stockholm           2     1,150.00   2,300.00
+Port handling Riga                     2       180.00     360.00
+Customs declaration                    1        95.00      95.00
+Continued on next page
+
+Baltic Freight Forwarding SIA          Page 2 of 2
+INVOICE BFF-26-1203 (continued)
+Description                          Qty   Unit price   Amount
+Cargo insurance                        1       140.00     140.00
+Fuel surcharge                         1        85.00      85.00
+
+Subtotal                                               2,980.00
+VAT 0% (reverse charge, Art. 196)                          0.00
+Total EUR                                              2,980.00

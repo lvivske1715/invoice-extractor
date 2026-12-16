@@ -1,0 +1,19 @@
+FACTURA
+Número: 2026/A-0193
+Fecha: 21/10/2026
+Vencimiento: 20/11/2026
+
+Emisor: Soluciones Mediterráneo S.L.
+CIF: B12345678
+Avda. del Puerto 45, 46021 Valencia
+
+Cliente: Clínica Veterinaria Albufera S.L.
+CIF: B87654321
+
+Concepto                              Cant.   Precio     Importe
+Mantenimiento informático mensual      1     320,00     320,00
+Licencia antivirus (puesto)            8      12,50     100,00
+
+Base imponible:   420,00 €
+IVA (21%):         88,20 €
+TOTAL:            508,20 €

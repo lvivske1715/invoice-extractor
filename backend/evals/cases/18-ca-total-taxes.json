@@ -1,0 +1,27 @@
+{
+  "invoice_number": "MR-4410",
+  "invoice_date": "2026-10-30",
+  "due_date": "2026-11-29",
+  "currency": "CAD",
+  "vendor_name": "Maple Ridge IT Services Ltd.",
+  "vendor_tax_id": "123456789 RT0001",
+  "customer_name": "Lakeside Physiotherapy Clinic",
+  "customer_tax_id": null,
+  "line_items": [
+    {
+      "description": "Managed IT services – October",
+      "quantity": "1",
+      "unit_price": "1400.00",
+      "amount": "1400.00"
+    },
+    {
+      "description": "Laptop setup",
+      "quantity": "3",
+      "unit_price": "120.00",
+      "amount": "360.00"
+    }
+  ],
+  "subtotal": "1760.00",
+  "tax_amount": "211.20",
+  "total": "1971.20"
+}

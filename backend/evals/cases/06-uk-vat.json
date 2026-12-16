@@ -1,0 +1,27 @@
+{
+  "invoice_number": "TP-2291",
+  "invoice_date": "2026-10-02",
+  "due_date": "2026-11-01",
+  "currency": "GBP",
+  "vendor_name": "Thistle & Pine Design Ltd",
+  "vendor_tax_id": "GB 123 4567 89",
+  "customer_name": "Riverside Dental Practice",
+  "customer_tax_id": null,
+  "line_items": [
+    {
+      "description": "Brand identity package",
+      "quantity": "1",
+      "unit_price": "1800.00",
+      "amount": "1800.00"
+    },
+    {
+      "description": "Business cards (500)",
+      "quantity": "2",
+      "unit_price": "65.00",
+      "amount": "130.00"
+    }
+  ],
+  "subtotal": "1930.00",
+  "tax_amount": "386.00",
+  "total": "2316.00"
+}

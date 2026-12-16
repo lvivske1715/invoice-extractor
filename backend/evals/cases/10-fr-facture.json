@@ -1,0 +1,27 @@
+{
+  "invoice_number": "F-2026-0349",
+  "invoice_date": "2026-11-14",
+  "due_date": "2026-12-14",
+  "currency": "EUR",
+  "vendor_name": "Atelier Lumière SARL",
+  "vendor_tax_id": "FR40123456789",
+  "customer_name": "Librairie Vauban",
+  "customer_tax_id": "FR83987654321",
+  "line_items": [
+    {
+      "description": "Éclairage vitrine LED",
+      "quantity": "2",
+      "unit_price": "480.00",
+      "amount": "960.00"
+    },
+    {
+      "description": "Installation",
+      "quantity": "1",
+      "unit_price": "290.00",
+      "amount": "290.00"
+    }
+  ],
+  "subtotal": "1250.00",
+  "tax_amount": "250.00",
+  "total": "1500.00"
+}

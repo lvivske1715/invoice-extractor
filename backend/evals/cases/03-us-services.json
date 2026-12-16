@@ -1,0 +1,33 @@
+{
+  "invoice_number": "BL-10458",
+  "invoice_date": "2026-11-04",
+  "due_date": "2026-12-04",
+  "currency": "USD",
+  "vendor_name": "Brightline Consulting Inc.",
+  "vendor_tax_id": "84-1234567",
+  "customer_name": "Greenfield Analytics LLC",
+  "customer_tax_id": null,
+  "line_items": [
+    {
+      "description": "Data pipeline audit",
+      "quantity": "12",
+      "unit_price": "150.00",
+      "amount": "1800.00"
+    },
+    {
+      "description": "Dashboard redesign",
+      "quantity": "20",
+      "unit_price": "125.00",
+      "amount": "2500.00"
+    },
+    {
+      "description": "Stakeholder workshop (half day)",
+      "quantity": "1",
+      "unit_price": "900.00",
+      "amount": "900.00"
+    }
+  ],
+  "subtotal": "5200.00",
+  "tax_amount": "0.00",
+  "total": "5200.00"
+}
