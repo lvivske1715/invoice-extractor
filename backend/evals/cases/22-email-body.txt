@@ -1,0 +1,19 @@
+Hi Sam,
+
+Please find the invoice for last month's hosting below.
+
+Invoice number: CLOUD-88213
+Issued: 2026-12-01, please pay by 2026-12-15.
+
+Cloudnest Hosting OÜ (VAT EE102345678)
+Customer: Pixelpress Studio
+
+- Managed VPS, 4 vCPU — 2 × €40.00 = €80.00
+- Backup storage 500 GB — 1 × €15.00 = €15.00
+
+Net: €95.00
+VAT 24%: €22.80
+Total: €117.80
+
+Best,
+Kadri from Cloudnest billing

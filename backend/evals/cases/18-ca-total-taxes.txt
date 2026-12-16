@@ -1,0 +1,13 @@
+Maple Ridge IT Services Ltd.
+GST/HST No. 123456789 RT0001
+Invoice: MR-4410
+Date: October 30, 2026
+Due: November 29, 2026
+Billed to: Lakeside Physiotherapy Clinic
+
+Managed IT services – October        1    1,400.00    1,400.00
+Laptop setup                          3      120.00      360.00
+
+Subtotal                                               1,760.00
+Total taxes (GST 5% + PST 7%)                            211.20
+Total CAD                                              1,971.20

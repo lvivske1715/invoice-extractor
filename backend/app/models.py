@@ -35,6 +35,7 @@ class ReviewStatus(StrEnum):
     OPEN = "open"
     APPROVED = "approved"
     REJECTED = "rejected"
+    SUPERSEDED = "superseded"
 
 
 class Document(Base):
@@ -51,6 +52,10 @@ class Document(Base):
 
     runs: Mapped[list["Run"]] = relationship(back_populates="document")
     extractions: Mapped[list["Extraction"]] = relationship(back_populates="document")
+
+    @property
+    def has_text(self) -> bool:
+        return bool(self.text)
 
 
 class Run(Base):
@@ -77,7 +82,7 @@ class Extraction(Base):
 
     id: Mapped[int] = mapped_column(primary_key=True)
     document_id: Mapped[int] = mapped_column(ForeignKey("documents.id"), index=True)
-    run_id: Mapped[int] = mapped_column(ForeignKey("runs.id"))
+    run_id: Mapped[int | None] = mapped_column(ForeignKey("runs.id"))
     data: Mapped[dict[str, Any]] = mapped_column(JSONB)
     is_valid: Mapped[bool]
     created_at: Mapped[datetime] = mapped_column(server_default=func.now())
@@ -93,5 +98,9 @@ class ReviewItem(Base):
     extraction_id: Mapped[int | None] = mapped_column(ForeignKey("extractions.id"))
     reason: Mapped[str] = mapped_column(Text)
     status: Mapped[str] = mapped_column(String(32), default=ReviewStatus.OPEN, index=True)
+    note: Mapped[str | None] = mapped_column(Text)
     created_at: Mapped[datetime] = mapped_column(server_default=func.now())
     resolved_at: Mapped[datetime | None]
+
+    document: Mapped[Document] = relationship()
+    extraction: Mapped[Extraction | None] = relationship()

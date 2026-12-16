@@ -1,0 +1,27 @@
+{
+  "invoice_number": null,
+  "invoice_date": null,
+  "due_date": null,
+  "currency": "CAD",
+  "vendor_name": "Green Leaf Catering",
+  "vendor_tax_id": null,
+  "customer_name": "Orbit Robotics team offsite",
+  "customer_tax_id": null,
+  "line_items": [
+    {
+      "description": "Buffet lunch for 25 guests",
+      "quantity": "25",
+      "unit_price": "18.00",
+      "amount": "450.00"
+    },
+    {
+      "description": "Coffee & tea station",
+      "quantity": null,
+      "unit_price": null,
+      "amount": "120.00"
+    }
+  ],
+  "subtotal": null,
+  "tax_amount": null,
+  "total": "570.00"
+}

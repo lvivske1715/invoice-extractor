@@ -1,0 +1,18 @@
+Fietswerk Utrecht B.V.
+KvK 12345678 · BTW NL001234567B01
+
+Factuur
+Factuurnummer: 2026-0877
+Factuurdatum: 19-11-2026
+Vervaldatum: 03-12-2026
+
+Klant: Koeriersdienst Snel B.V.
+BTW NL009876543B01
+
+Omschrijving                  Aantal   Prijs      Bedrag
+Onderhoud bakfiets               4     € 95,00    € 380,00
+Nieuwe banden (set)              2     € 64,50    € 129,00
+
+Subtotaal                                 € 509,00
+BTW 21%                                   € 106,89
+Totaal                                    € 615,89

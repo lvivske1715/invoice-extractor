@@ -1,0 +1,27 @@
+{
+  "invoice_number": "NW-77812",
+  "invoice_date": "2026-12-02",
+  "due_date": "2026-12-16",
+  "currency": "EUR",
+  "vendor_name": "Northwind Supplies Ltd.",
+  "vendor_tax_id": "IE6388047V",
+  "customer_name": "Copper Kettle Café",
+  "customer_tax_id": null,
+  "line_items": [
+    {
+      "description": "Espresso grinder burrs",
+      "quantity": "3",
+      "unit_price": "40.00",
+      "amount": "120.00"
+    },
+    {
+      "description": "Milk jugs 600ml",
+      "quantity": "12",
+      "unit_price": "8.50",
+      "amount": "102.00"
+    }
+  ],
+  "subtotal": "222.00",
+  "tax_amount": "51.06",
+  "total": "273.06"
+}

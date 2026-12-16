@@ -1,0 +1,33 @@
+{
+  "invoice_number": "INV-2026-0042",
+  "invoice_date": "2026-12-01",
+  "due_date": "2026-12-31",
+  "currency": "EUR",
+  "vendor_name": "Lytopys Digital LLC",
+  "vendor_tax_id": "43871252",
+  "customer_name": "Nordbyte Solutions GmbH",
+  "customer_tax_id": "DE000000000",
+  "line_items": [
+    {
+      "description": "Backend development (FastAPI), November 2026",
+      "quantity": "62",
+      "unit_price": "45.00",
+      "amount": "2790.00"
+    },
+    {
+      "description": "Code review & architecture consulting",
+      "quantity": "8",
+      "unit_price": "60.00",
+      "amount": "480.00"
+    },
+    {
+      "description": "Cloud infrastructure setup",
+      "quantity": "1",
+      "unit_price": "350.00",
+      "amount": "350.00"
+    }
+  ],
+  "subtotal": "3620.00",
+  "tax_amount": "0.00",
+  "total": "3620.00"
+}

@@ -1,0 +1,27 @@
+{
+  "invoice_number": "241/2026",
+  "invoice_date": "2026-09-30",
+  "due_date": "2026-10-30",
+  "currency": "EUR",
+  "vendor_name": "Tipografia Ferraro S.r.l.",
+  "vendor_tax_id": "IT01234567890",
+  "customer_name": "Cantina Colli Alti S.a.s.",
+  "customer_tax_id": "IT09876543210",
+  "line_items": [
+    {
+      "description": "Etichette vino (rotolo 1000)",
+      "quantity": "6",
+      "unit_price": "75.00",
+      "amount": "450.00"
+    },
+    {
+      "description": "Cartoni personalizzati",
+      "quantity": "200",
+      "unit_price": "1.20",
+      "amount": "240.00"
+    }
+  ],
+  "subtotal": "690.00",
+  "tax_amount": "151.80",
+  "total": "841.80"
+}

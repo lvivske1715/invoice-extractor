@@ -1,0 +1,17 @@
+FAKTURA – DAŇOVÝ DOKLAD č. 2026110045
+
+Dodavatel: Pivovarské služby s.r.o.
+IČO: 27654321, DIČ: CZ27654321
+Odběratel: Restaurace U Mostu s.r.o.
+DIČ: CZ08765432
+
+Datum vystavení: 15.11.2026
+Datum splatnosti: 29.11.2026
+
+Položka                     Množství   Cena/ks     Celkem
+Sanitace výčepního zařízení     2     1 800,00    3 600,00
+Náhradní kohout                 1       950,00      950,00
+
+Základ DPH 21 %:   4 550,00 Kč
+DPH 21 %:            955,50 Kč
+Celkem k úhradě:   5 505,50 Kč

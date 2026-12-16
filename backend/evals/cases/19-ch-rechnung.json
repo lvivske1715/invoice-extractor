@@ -1,0 +1,27 @@
+{
+  "invoice_number": "2026-311",
+  "invoice_date": "2026-12-03",
+  "due_date": "2027-01-02",
+  "currency": "CHF",
+  "vendor_name": "Alpenblick Treuhand AG",
+  "vendor_tax_id": "CHE-123.456.789 MWST",
+  "customer_name": "Bergsport Keller GmbH",
+  "customer_tax_id": null,
+  "line_items": [
+    {
+      "description": "Buchhaltung Q4 2026",
+      "quantity": "1",
+      "unit_price": null,
+      "amount": "2400.00"
+    },
+    {
+      "description": "Jahresabschluss Vorbereitung",
+      "quantity": "1",
+      "unit_price": null,
+      "amount": "1150.00"
+    }
+  ],
+  "subtotal": "3550.00",
+  "tax_amount": "287.55",
+  "total": "3837.55"
+}

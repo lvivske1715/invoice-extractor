@@ -1,0 +1,33 @@
+{
+  "invoice_number": "RE-2026-0815",
+  "invoice_date": "2026-11-05",
+  "due_date": "2026-11-19",
+  "currency": "EUR",
+  "vendor_name": "Werkstatt Hoffmann GmbH",
+  "vendor_tax_id": "DE287654321",
+  "customer_name": "Bäckerei Schulz KG",
+  "customer_tax_id": "DE312345678",
+  "line_items": [
+    {
+      "description": "Wartung Backofen",
+      "quantity": "1",
+      "unit_price": "1150.00",
+      "amount": "1150.00"
+    },
+    {
+      "description": "Ersatzteil Heizelement",
+      "quantity": "2",
+      "unit_price": "189.50",
+      "amount": "379.00"
+    },
+    {
+      "description": "Anfahrtspauschale",
+      "quantity": "1",
+      "unit_price": "45.00",
+      "amount": "45.00"
+    }
+  ],
+  "subtotal": "1574.00",
+  "tax_amount": "299.06",
+  "total": "1873.06"
+}

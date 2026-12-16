@@ -1,0 +1,17 @@
+FATTURA N. 241/2026 del 30/09/2026
+
+Cedente/Prestatore: Tipografia Ferraro S.r.l.
+Via Garibaldi 21, 10122 Torino
+P.IVA IT01234567890
+
+Cessionario/Committente: Cantina Colli Alti S.a.s.
+P.IVA IT09876543210
+
+Descrizione                     Quantità   Prezzo unit.   Importo
+Etichette vino (rotolo 1000)        6         75,00        450,00
+Cartoni personalizzati            200          1,20        240,00
+
+Imponibile           690,00
+IVA 22%              151,80
+Totale documento     841,80 EUR
+Scadenza pagamento: 30/10/2026

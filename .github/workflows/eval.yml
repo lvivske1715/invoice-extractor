@@ -1,0 +1,55 @@
+name: Eval
+
+on:
+  push:
+    branches: [main, dev]
+    paths:
+      - backend/app/services/llm.py
+      - backend/app/services/invoice.py
+      - backend/evals/**
+      - .github/workflows/eval.yml
+  pull_request:
+    paths:
+      - backend/app/services/llm.py
+      - backend/app/services/invoice.py
+      - backend/evals/**
+      - .github/workflows/eval.yml
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    env:
+      LLM_PROVIDER: ${{ vars.LLM_PROVIDER || 'anthropic' }}
+      LLM_MODEL: ${{ vars.LLM_MODEL || 'claude-haiku-5-5' }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      MIN_ACCURACY: ${{ vars.EVAL_MIN_ACCURACY || '0.9' }}
+
+    defaults:
+      run:
+        working-directory: backend
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: backend/pyproject.toml
+
+      - name: Install dependencies
+        run: pip install -e .
+
+      - name: Run eval
+        run: python -m evals --report "$GITHUB_STEP_SUMMARY" --min-accuracy "$MIN_ACCURACY"

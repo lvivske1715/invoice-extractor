@@ -1,0 +1,20 @@
+Atelier Lumière SARL
+18 rue des Tanneurs, 69002 Lyon
+N° TVA : FR40123456789
+
+FACTURE N° F-2026-0349
+Date de facture : 14/11/2026
+Date d'échéance : 14/12/2026
+
+Client : Librairie Vauban
+3 place Bellecour, 69002 Lyon
+N° TVA : FR83987654321
+
+Désignation                 Qté   PU HT       Total HT
+Éclairage vitrine LED        2    480,00 €    960,00 €
+Installation                 1    290,00 €    290,00 €
+
+Total HT          1 250,00 €
+TVA 20 %            250,00 €
+Total TTC         1 500,00 €
+Net à payer       1 500,00 €

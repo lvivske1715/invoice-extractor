@@ -1,0 +1,33 @@
+{
+  "invoice_number": "SO-5520",
+  "invoice_date": "2026-11-11",
+  "due_date": "2026-11-26",
+  "currency": "USD",
+  "vendor_name": "Summit Outdoor Gear Co.",
+  "vendor_tax_id": "91-7654321",
+  "customer_name": "Alpine Youth Club",
+  "customer_tax_id": null,
+  "line_items": [
+    {
+      "description": "Trekking poles (pair)",
+      "quantity": "10",
+      "unit_price": "60.00",
+      "amount": "600.00"
+    },
+    {
+      "description": "Headlamp 300lm",
+      "quantity": "10",
+      "unit_price": "35.00",
+      "amount": "350.00"
+    },
+    {
+      "description": "Club discount",
+      "quantity": null,
+      "unit_price": null,
+      "amount": "-95.00"
+    }
+  ],
+  "subtotal": "855.00",
+  "tax_amount": "68.40",
+  "total": "923.40"
+}

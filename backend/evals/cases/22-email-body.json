@@ -1,0 +1,27 @@
+{
+  "invoice_number": "CLOUD-88213",
+  "invoice_date": "2026-12-01",
+  "due_date": "2026-12-15",
+  "currency": "EUR",
+  "vendor_name": "Cloudnest Hosting OÜ",
+  "vendor_tax_id": "EE102345678",
+  "customer_name": "Pixelpress Studio",
+  "customer_tax_id": null,
+  "line_items": [
+    {
+      "description": "Managed VPS, 4 vCPU",
+      "quantity": "2",
+      "unit_price": "40.00",
+      "amount": "80.00"
+    },
+    {
+      "description": "Backup storage 500 GB",
+      "quantity": "1",
+      "unit_price": "15.00",
+      "amount": "15.00"
+    }
+  ],
+  "subtotal": "95.00",
+  "tax_amount": "22.80",
+  "total": "117.80"
+}

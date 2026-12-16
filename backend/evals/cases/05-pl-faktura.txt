@@ -1,0 +1,22 @@
+FAKTURA VAT nr FV/112/11/2026
+Data wystawienia: 2026-11-20
+Termin płatności: 2026-12-04
+
+Sprzedawca:
+Kwiatowa Sp. z o.o.
+ul. Ogrodowa 7, 00-893 Warszawa
+NIP: 525-123-45-67
+
+Nabywca:
+Hotel Pod Lipami S.A.
+ul. Lipowa 2, 31-001 Kraków
+NIP: 676-987-65-43
+
+Lp. Nazwa towaru lub usługi      Ilość  Cena netto   Wartość netto
+1   Dekoracje kwiatowe – recepcja   4     350,00 zł    1 400,00 zł
+2   Bukiety okolicznościowe        10      85,00 zł      850,00 zł
+
+Razem netto:   2 250,00 zł
+VAT 23%:         517,50 zł
+Razem brutto:  2 767,50 zł
+Do zapłaty: 2 767,50 zł

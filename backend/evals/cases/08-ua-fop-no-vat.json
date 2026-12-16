@@ -1,0 +1,27 @@
+{
+  "invoice_number": "57",
+  "invoice_date": "2026-11-14",
+  "due_date": null,
+  "currency": "UAH",
+  "vendor_name": "ФОП Гнатюк Ірина Петрівна",
+  "vendor_tax_id": "3012345678",
+  "customer_name": "ТОВ «Карпатська Кава»",
+  "customer_tax_id": "41234567",
+  "line_items": [
+    {
+      "description": "Фотозйомка меню",
+      "quantity": "1",
+      "unit_price": "7500.00",
+      "amount": "7500.00"
+    },
+    {
+      "description": "Ретуш фото",
+      "quantity": "30",
+      "unit_price": "150.00",
+      "amount": "4500.00"
+    }
+  ],
+  "subtotal": "12000.00",
+  "tax_amount": null,
+  "total": "12000.00"
+}

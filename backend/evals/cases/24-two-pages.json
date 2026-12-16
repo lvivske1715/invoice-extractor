@@ -1,0 +1,45 @@
+{
+  "invoice_number": "BFF-26-1203",
+  "invoice_date": "2026-12-03",
+  "due_date": "2026-12-17",
+  "currency": "EUR",
+  "vendor_name": "Baltic Freight Forwarding SIA",
+  "vendor_tax_id": "LV40003123456",
+  "customer_name": "Nordic Furniture AB",
+  "customer_tax_id": "SE556677889901",
+  "line_items": [
+    {
+      "description": "Container 40' Riga–Stockholm",
+      "quantity": "2",
+      "unit_price": "1150.00",
+      "amount": "2300.00"
+    },
+    {
+      "description": "Port handling Riga",
+      "quantity": "2",
+      "unit_price": "180.00",
+      "amount": "360.00"
+    },
+    {
+      "description": "Customs declaration",
+      "quantity": "1",
+      "unit_price": "95.00",
+      "amount": "95.00"
+    },
+    {
+      "description": "Cargo insurance",
+      "quantity": "1",
+      "unit_price": "140.00",
+      "amount": "140.00"
+    },
+    {
+      "description": "Fuel surcharge",
+      "quantity": "1",
+      "unit_price": "85.00",
+      "amount": "85.00"
+    }
+  ],
+  "subtotal": "2980.00",
+  "tax_amount": "0.00",
+  "total": "2980.00"
+}

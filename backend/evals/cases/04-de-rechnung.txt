@@ -1,0 +1,24 @@
+Werkstatt Hoffmann GmbH · Industriestraße 14 · 70565 Stuttgart
+USt-IdNr.: DE287654321
+
+Rechnung
+Rechnungsnummer: RE-2026-0815
+Rechnungsdatum: 05.11.2026
+Zahlbar bis: 19.11.2026
+
+Kunde:
+Bäckerei Schulz KG
+Lindenweg 3
+70173 Stuttgart
+USt-IdNr.: DE312345678
+
+Pos. Bezeichnung                    Menge   Einzelpreis   Gesamt
+1    Wartung Backofen                  1      1.150,00 €   1.150,00 €
+2    Ersatzteil Heizelement            2        189,50 €     379,00 €
+3    Anfahrtspauschale                 1         45,00 €      45,00 €
+
+Nettobetrag                                              1.574,00 €
+zzgl. 19 % USt                                             299,06 €
+Rechnungsbetrag                                          1.873,06 €
+
+Bitte überweisen Sie den Betrag unter Angabe der Rechnungsnummer.
